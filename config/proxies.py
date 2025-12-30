@@ -1,0 +1,5 @@
+PROXIES = [
+    None,  # No proxy (fallback)
+    # "http://123.45.67.89:8080",
+    # "http://98.76.54.32:3128"
+]

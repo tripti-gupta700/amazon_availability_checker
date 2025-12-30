@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Amazon Availability Dashboard</title>
+    <style>
+        table { width: 100%; border-collapse: collapse; }
+        th, td { border: 1px solid #ccc; padding: 8px; }
+        th { background: #222; color: white; }
+    </style>
+</head>
+<body>
+<h2>Amazon Product Availability Dashboard</h2>
+<table>
+<tr>
+    <th>Product</th>
+    <th>Status</th>
+    <th>Price</th>
+    <th>Checked At</th>
+</tr>
+{% for p in products %}
+<tr>
+    <td>{{ p.name }}</td>
+    <td>{{ p.status }}</td>
+    <td>{{ p.price }}</td>
+    <td>{{ p.time }}</td>
+</tr>
+{% endfor %}
+</table>
+</body>
+</html>
